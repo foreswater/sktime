@@ -7,6 +7,7 @@
 |---|---|
 | [anomaly_detection_lof.ipynb](anomaly_detection_lof.ipynb) | LOF 原理、固定 YAHOO 序列、分数审计、图表及可选完整 Benchmark |
 | [anomaly_detection_iforest.ipynb](anomaly_detection_iforest.ipynb) | Isolation Forest 原理、逐点输入审计、随机性、与 LOF 同协议对比及可选完整 Benchmark |
+| [anomaly_detection_knn.ipynb](anomaly_detection_knn.ipynb) | KNN 距离型异常检测：原理、两种分数口径、k 的影响及与 LOF/IForest 同协议对比 |
 | [_template.ipynb](_template.ipynb) | 12 节教学骨架；无训练或下载副作用 |
 | [requirements-lof.txt](requirements-lof.txt) | 独立 CPU 环境依赖 |
 | [VALIDATION.md](VALIDATION.md) | 此贡献的实测结果、耗时与限制 |
